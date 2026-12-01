@@ -24,11 +24,11 @@ index="tch-web"
 
 | Sourcetype | Events |
 | --- | ---: |
-| `_json` | 8,610 |
-| `tch -web` | 2,870 |
-| `tch-web` | 2,870 |
+| `_json`    | 8,610      |
+| `tch -web` | 2,870      |
+| `tch-web`  | 2,870      |
 
-One sourcetype had a stray space in its name, and all three came from `thc_web.ndjson`—meaning the file had been ingested multiple times.
+One sourcetype had a additional space in its name, and all three came from `thc_web.ndjson`—meaning the file had been ingested multiple times.
 
 ---
 
