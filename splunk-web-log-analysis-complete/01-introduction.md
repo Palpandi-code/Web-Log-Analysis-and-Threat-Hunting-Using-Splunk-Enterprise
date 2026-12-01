@@ -1,14 +1,7 @@
-# About this project
 
-I built this lab to practise investigating web server logs in Splunk the way a SOC analyst would—starting from raw log validation, establishing a baseline, and separating potential security activity from regular application errors.
+# About the Project
 
-Looking through the logs, three issues stood out: heavy duplicate indexing, one client showing signs of automated scanning, and a broken `/checkout` endpoint on one of the web servers.
-
-| Finding | Summary |
-| --- | --- |
-| Duplicate records | 80% of indexed events were extra copies |
-| Suspicious client (`45.155.205.99`) | 150 requests total, 96% returning HTTP 404 |
-| Checkout issue (`thc-web02`) | 52.81% HTTP 500 error rate on `/checkout` |
+This project focuses on investigating web server logs using Splunk Enterprise from a SOC analyst's perspective. The primary objective is to understand normal web traffic patterns, identify suspicious requests, detect potential reconnaissance activity, and distinguish security-related incidents from application errors through systematic log analysis.
 
 ---
 
