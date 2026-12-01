@@ -5,7 +5,7 @@ Next, I used `dc(_raw)` to compare total indexed events against distinct raw rec
 ```spl
 index="tch-web" source="thc_web.ndjson" sourcetype="_json"
 | stats count as total_events
-         dc(_raw) as unique_raw_events
+        dc(_raw) as unique_raw_events
 | eval duplicate_events=total_events-unique_raw_events
 ```
 
