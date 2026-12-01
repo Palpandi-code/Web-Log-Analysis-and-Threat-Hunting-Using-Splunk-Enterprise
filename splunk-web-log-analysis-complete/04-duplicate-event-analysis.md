@@ -13,7 +13,8 @@ index="tch-web" source="thc_web.ndjson" sourcetype="_json"
 
 ```spl
 index="tch-web" source="thc_web.ndjson"
-| stats count as total_events dc(_raw) as unique_events
+| stats count as total_events
+        dc(_raw) as unique_events
 | eval duplicate_events=total_events-unique_events
 | eval duplicate_percentage=round((duplicate_events/total_events)*100,2)
 ```
