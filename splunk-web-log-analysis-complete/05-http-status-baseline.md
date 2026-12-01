@@ -22,7 +22,7 @@ index="tch-web" source="thc_web.ndjson" sourcetype="_json"
 | 500 | Internal server error | 194 | 6.76% |
 | 301 | Permanent redirect | 128 | 4.46% |
 
-Most traffic returned `200 OK`, so I started by checking who was generating the 310 `404` responses.
+Most traffic returned `200 OK`, so I started by checking who was generating the `301` `404` responses.
 
 ---
 
